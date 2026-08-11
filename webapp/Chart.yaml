@@ -1,0 +1,13 @@
+apiVersion: v2
+name: webapp
+description: A sample Helm chart that depends on Bitnami Redis
+type: application
+version: 0.1.0
+appVersion: "1.0.0"
+icon: https://bitnami.com/assets/stacks/redis/img/redis-stack-220x234.png
+
+dependencies:
+  - name: redis
+    version: "18.x.x"
+    repository: "https://charts.bitnami.com/bitnami"
+    condition: redis.enabled
